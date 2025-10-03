@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">TipSplitter</string>
+    <string name="tip_calculator_title">Tip Calculator</string>
+    <string name="total_bill_amount">Total Bill Amount</string>
+    <string name="number_of_diners">Number of Diners</string>
+    <string name="include_tip">Include Tip</string>
+    <string name="tip_percentage">Tip Percentage: %d%%</string>
+    <string name="results">Results</string>
+    <string name="tip_amount">Tip Amount</string>
+    <string name="total_per_person">Total per Person</string>
+</resources>

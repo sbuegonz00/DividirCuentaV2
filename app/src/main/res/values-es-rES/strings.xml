@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DividirCuenta</string>
+    <string name="tip_calculator_title">Calculadora de Propinas</string>
+    <string name="total_bill_amount">Monto Total de la Cuenta</string>
+    <string name="number_of_diners">Número de Comensales</string>
+    <string name="include_tip">Incluir Propina</string>
+    <string name="tip_percentage">Porcentaje de Propina: %d%%</string>
+    <string name="results">Resultados</string>
+    <string name="tip_amount">Monto de Propina</string>
+    <string name="total_per_person">Total por Persona</string>
+</resources>
